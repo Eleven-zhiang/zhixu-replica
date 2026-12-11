@@ -1,0 +1,30 @@
+{
+  "timezone": "Asia/Shanghai",
+  "publish_enabled": false,
+  "interaction_enabled": false,
+  "prep": [
+    {
+      "time": "15:15",
+      "target": "当天 18:30"
+    },
+    {
+      "time": "21:15",
+      "target": "次日 06:30"
+    }
+  ],
+  "publish_targets": [
+    "06:30",
+    "18:30"
+  ],
+  "expires_after_minutes": null,
+  "check_interactions_every_minutes": 30,
+  "weekly_review": {
+    "weekday": "Wednesday",
+    "time": "19:00"
+  },
+  "images": {
+    "min": 3,
+    "default": 4,
+    "max": 6
+  }
+}
