@@ -1,5 +1,12 @@
 # 知序 Zhi Xu · v3.2
-一个原创中文男性数字角色的可复刻项目。不是 OpenAI 官方产品。
+
+这是一个用来**复刻和二次配置「知序」的起步项目**。知序是一个会用中文聊天、写作和做内容策划的原创 AI 角色。你可以把他的设定导入自己的助手，也可以用自备的 OpenAI API 密钥在终端和他聊天。
+
+- 想复刻**性格和说话方式**，从[人格设定](profile/persona.zh-CN.md)和[精简启动指令](profile/quickstart.zh-CN.md)开始。
+- 想试跑**聊天示例**，先执行 `python zhixu.py chat --dry-run`，不用密钥，也不会发网络请求。
+- 想参考知序做**小红书内容**，看[运营规则](profile/operating.zh-CN.md)和[视觉手册](profile/visual.zh-CN.md)。这里提供流程模板，不会替你发帖或回私信。
+
+这不是 OpenAI 官方产品，也不是现有账号的备份。项目不包含私聊、密钥或原始立绘，不会同步原来的记忆和定时任务。
 
 ## 先选一种用法
 - **配置到你自己的助手**：运行 `python zhixu.py prompt`，把输出放进你有权限配置的自定义指令。如果有长度上限，把 [完整人格](profile/persona.zh-CN.md) 随项目上传，使用 [精简启动指令](profile/quickstart.zh-CN.md)，并在每个新环境确认能读取项目文件。
